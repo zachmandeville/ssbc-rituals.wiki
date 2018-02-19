@@ -1,5 +1,0 @@
-# Another Page
-
-This is another page!!!
-
-Here's a link [[home]]
