@@ -1,1 +1,1 @@
-Welcome to the ssbc-rituals wiki!
+Welcome to the ssbc-rituals!  These are the [[rituals]] for secure scuttlebutt.
