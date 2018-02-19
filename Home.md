@@ -1,1 +1,1 @@
-Welcome to the ssbc-rituals wiki!
+index.md
