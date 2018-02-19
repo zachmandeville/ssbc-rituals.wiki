@@ -4,6 +4,16 @@ This is a spot to place our rituals as they develop, and to explore what it mean
 
 It is important to remember that all of this is _in flux_ and unfinished, as that is the very nature of a wiki.  This is never meant to be final, as we are using the wiki to explore, along with archive.  So you may find "dead links" and other unfinished pages.  If so: help us finish them!
 
-# Rituals
+## Handy Introduction
 
+[[Inspiration for Rituals| introduction]] - This is an introduction taken from an SSB thread for why establishing rituals is important!
+
+## Meta Tips
+[[how-to-create-a-ritual| creating-a-ritual]]
+
+## Rituals
 [[ritual-of-tips]]
+[[the-collaborators-call| The Collaborators' Call]]
+[[the-grants-ritual| The Grants Ritual]]
+
+
