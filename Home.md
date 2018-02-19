@@ -9,7 +9,7 @@ It is important to remember that all of this is _in flux_ and unfinished, as tha
 [[Inspiration for Rituals| introduction]] - This is an introduction taken from an SSB thread for why establishing rituals is important!
 
 ## Meta Tips
-[[how-to-create-a-ritual]]
+[How to Create a Ritual](how-to-create-a-ritual
 
 ## Rituals
 [[ritual-of-tips]]
