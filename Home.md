@@ -6,14 +6,14 @@ It is important to remember that all of this is _in flux_ and unfinished, as tha
 
 ## Handy Introduction
 
-[[Inspiration for Rituals| introduction]] - This is an introduction taken from an SSB thread for why establishing rituals is important!
+[Inspiration for Rituals](introduction) - This is an introduction taken from an SSB thread for why establishing rituals is important!
 
 ## Meta Tips
-[[how-to-create-a-ritual| creating-a-ritual]]
+[How to Create a Ritual](how-to-create-a-ritual)
 
 ## Rituals
 [[ritual-of-tips]]
-[[the-collaborators-call| The Collaborators' Call]]
-[[the-grants-ritual| The Grants Ritual]]
+[The Collaborators Call](the-collaborators-call)
+[The Grants Ritual](the-grants-ritual)
 
 
