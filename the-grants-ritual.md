@@ -9,7 +9,7 @@ Everyone can contribute to making the grants fly. If you notice that some conver
 The below are a couple of roles which have emerged from the past couple of rounds. They're rough. Let's improve them together :) 
 
 
-== MC (master of ceremony) ==
+## [MC - Master of Ceremonies](role:mc)
 
 This person gets the ball rolling and keeps it rolling. They do things like start the thread which invites grants, remind people of what it means, and progress the process to the next stage (e.g. applications are closed people, what do you think?).
 
