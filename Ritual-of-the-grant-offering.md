@@ -17,20 +17,20 @@
 * Glasses of water and walking shoes
 
 ## Time and Duration
-* This ritual happens once a month, at the start of the month, as long as there are grants to give out.i
+* This ritual happens once a month, at the start of the month, as long as there are grants to give out.
 * The ritual lasts until a set date.  This date is chosen by the MC for this month's ritual.  It generally is a week from when the ritual starts.  It is important to hold fast to this date, to make sure the ritual ends and all participants can stay grounded.
 
 ## The Ritual
-* ** Prior to the ritual, the MC begins a new Clarity Pad, following the [template](template_clarity-pad)**
+* **Prior to the ritual, the MC begins a new Clarity Pad, following the [template](template_clarity-pad)**
   * This pad will be used to condense the conversation happening around the proposals into easy to read highlights and crucial points.  As such, it will be fairly empty upon its creation. 
 * **The MC starts the ritual by summoning a discussion thread and setting an intention**
   * Each month has it's own thread to discuss the various adventurer's proposals and ultimately come to a decision on which adventurers are chosen this month.
   * The first and second posts in this thread are done by the MC.  The first post follows the [Summoning Thread Template](template_grant-summoning-thread).  The second post is a personal message from the MC, relaying some good intention they have for this month's ritual or some happy memory.  This is where that goodwill comes in, and helping set the happy, communal tone of the thread.
-* ** Noted Adventurers add links to their adventure proposals within the summoning thread**
+* **Noted Adventurers add links to their adventure proposals within the summoning thread**
   * We want to know which proposals are up for discussion this month, but each proposal will likely prompt many questions and comments.  This could make a central discussion thread hard to follow. To help, noted adventurers are encouraged to share their proposals as their own threads within the #ssbc-grants channel.  Then, a link to these threads are added to the central discussion, with a short summary of the proposal.  In this way, specific questions around how the proposal would work are kept to the relevant section, and the central summoning/discussion thread can focus on which adventures we'd like to fund.
 * **Submitted proposals are added to the clarity pad, by the MC or an awesome Shaper**
   * The clarity pad is intended to help give new people literal clarity on how this month's discussion is going.  It helps focus our attention to _what_ adventures are being discussed, and where one can read more about each one.  And so, to help our discussion the MC, a shaper, or the adventurer themself will add their proposal to this clarity pad as it's introduced. 
-* ** The community adds comments and questions about the proposal to the thread.  In other words, they discuss the grants!**
+* **The community adds comments and questions about the proposal to the thread.  In other words, they discuss the grants!**
   * As a member of the community, as you feel called to do so, put in your vote for which adventures you'd like to see funded this month.  This vote is more a colloquial thing.  You are vocalizing your support for a set of adventures.  Ultimately, the adjudicator decides which ones will get funded for the month, but they do so based on the temperature of the discussion.  And so giving forward your support helps with this.  
 * **Shapers help guide and focus the conversation, and gently direct off-topic posts to their relevant threads**
   * During all our vocal support and discussions, it can be easy for the conversation to get chaotic--or for a well-meaning side comment to become a dominant, off-topic discussion.  When this happens, shapers help keep the thread on track by guiding the discussion back to the root and encouraging the side comment to be on its own thread.  They can do this however they like, keeping the central intention in mind and with ample goodwill.  
