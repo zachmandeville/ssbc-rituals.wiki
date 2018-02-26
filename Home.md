@@ -19,3 +19,4 @@ It is important to remember that all of this is _in flux_ and unfinished, as tha
 ## Meta
 * [Index of pages, based on their tags](tag-index)
 * [How to Create a Ritual](how-to-create-a-ritual)
+* [The Lifecycle of a Ritual](lifecycle-of-a-ritual)
