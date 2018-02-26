@@ -1,4 +1,4 @@
-:ritual:
+:ritual:grant:
 
 # The Grants Ritual
 
@@ -31,11 +31,11 @@ The entire grants ritual is long, and made up of smaller rituals that make this 
 
 ## The Ritual
 
-The Ritual is made up of three parts, each of them their own ritual:
+The Ritual is made up of three parts, each of them their own ritual.  You can click on each to go to their own ritual page:
 
-* [The Ritual of Grant Offering](Ritual-of-the-grant-offering)
+* [The Ritual of Grant Offering](ritual-of-the-grant-offering)
 * [Journey of the Grant](journey-of-the-grant)
-* [Ritual of Homecoming](Ritual-of--homecoming)
+* [Ritual of Homecoming](ritual-of-homecoming)
 
 You do not need to finish the entire grant ritual before you can start another one.  This is about drawing up energy from as many sides as possible to take us to as many places as possible. 
 

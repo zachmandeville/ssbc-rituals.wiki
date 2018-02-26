@@ -11,7 +11,7 @@ To gather [[awesome-person| awesome people]] and [[elder-butt|elder butts]] toge
 These calls happen once a month, at the start of the month
 
 ## Materials
-* [[mnemosynes-hack-for-contributor-calls-| Mnemosyne's Hack for Contributor Calls]]
+* [[template_mnemosyne-hack-for-collaborators-call| Mnemosyne's Hack for Contributor Calls]]
 * A computer
 * A successfully cast [[summoning-for-the-collaborators-call|Summoning for the Contributor's Call]]
 * headphones
@@ -20,8 +20,8 @@ These calls happen once a month, at the start of the month
 ## Participants
 * New Awesome People
 * Elder Butts
-* An [[MC]]
-* a [[Rememberer]]
+* An [MC](role_mc)
+* a [Rememberer](role_rememberer)
 
 ## Ritual
 :todo:

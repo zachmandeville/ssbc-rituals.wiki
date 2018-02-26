@@ -3,12 +3,15 @@
 # The Ritual of Grant Offering
 
 ## Intention
+Create a space to discuss proposed grants for the month and then decide upon up to four to fund.  The intention of it being a ritual is to help keep this entire discussion positive, on-topic, and timely.
+
 ## Participants
 * [Noted Adventurers](role_noted-adventurers), each with their own [adventurer's proposal](adventurers-proposal)
 * [MC](role_mc)
 * [Shaper](role_shaper)
 * [Adjudicator](role_adjudicator)
 * [A Consenting Community](role_consenting-community)
+
 ## Materials
 * A [discussion thread](grant-summoning-thread)
 * Multiple [Adventurer's Proposals](adventurers-proposal)

@@ -8,11 +8,14 @@ It is important to remember that all of this is _in flux_ and unfinished, as tha
 
 * [Inspiration for Rituals](introduction) - This is an introduction taken from an SSB thread for why establishing rituals is important!
 
-## Meta Tips
-* [How to Create a Ritual](how-to-create-a-ritual)
-
 ## Rituals
 * [The Grants Ritual](the-grants-ritual)
+  * [The Grant Discussion (ritual of grant offering)](ritual-of-the-grant-offering)
+  * [Journey of the Grant](journey-of-the-grant)
+  * [Celebrating the end of grants (ritual of homecoming)](ritual-of-homecoming)
 * [The Collaborators Call](the-collaborators-call)
 * [Ritual of Tips](ritual-of-tips)
 
+## Meta
+* [Index of pages, based on their tags](tag-index)
+* [How to Create a Ritual](how-to-create-a-ritual)

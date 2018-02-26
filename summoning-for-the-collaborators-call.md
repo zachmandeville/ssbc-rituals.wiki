@@ -18,7 +18,7 @@ Contributors' Call.
 
 ## Materials
 * A friendly post in #new-people
-* A [[contributors-gathering-charm| Contributors Gathering Charm]]
+* A [[collaborators-gathering-charm| Contributors Gathering Charm]]
 * A doodle poll ( :todo: add doodle poll link)
 * [[mnemosynes-hackpad| Mnemosyne's Hackpad]]
 * Some type of fruit.

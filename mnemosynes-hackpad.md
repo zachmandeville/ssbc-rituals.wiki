@@ -1,4 +1,4 @@
-:charmed-object:hackmd:
+:charmed-object:
 
 # Mnemosyne's Hackpad
 
@@ -6,6 +6,6 @@ A hackmd document made for the easy remembering of an awesome meeting or thing t
 
 ## Mnemosyne's Templates 
 
-[[mnemosynes-hack-for-contributor-calls-| Mnemosyne's Hack for Contributor Calls]]
+[[template_mnemosyne-hack-for-collaborators-call| Mnemosyne's Hack for Contributor Calls]]
 
 

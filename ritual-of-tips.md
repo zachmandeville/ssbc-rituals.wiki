@@ -1,10 +1,10 @@
 :ritual:
- = The Ritual of Tips =
+# The Ritual of Tips
 
-== Intention ==
+** Intention  
 To refine and expand the known 'good tips' for navigating the scuttlebutt technology and community, and to provide new members of our community a low-stakes entrance to contributing.
 
-== Participants ==
+** Participants  
 
  At least one(1) [[awesome-person]] who has noticed some useful tips about our community or
   technology that they think would help new members get acclimated to this scuttlepelago.  You can
@@ -30,7 +30,7 @@ When the participants are in place, the ritual can take place upon the next phas
 * The Scroll of Newness
 * A cup of water for each participant
 
-== The Ritual ==
+** The Ritual  
 
 When the participants have found each other, and upon the next phase of the moon, the initiating awesome-person starts up a group chat on SSB with the other other awesome-people and elder-butts.  The circle is cast with them saying 'hey, let's talk about some tips!' Or some other nice greeting.
 
@@ -48,7 +48,7 @@ The ritual is brought to a close by one of the awesome persons writing up a post
 
 Lastly, everyone drinks a cup of water.  This isn't directly tied to the ritual, it is just important for people to stay hydrated and I don't think people drink enough water!
 
-== See also ==
+** See also  
 
  It can be tough to track the phases of the moon, luckily @[kas](@dBQlwh9Gtr3i5YMOGtIOKtGNVepeu+nyb6KGl1vtOcM=.ed25519) has been quietly maintaining a channel at #moon for exactly this!
 

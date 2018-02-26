@@ -1,4 +1,4 @@
-:rituals: 
+:meta:
 
 # Rituals Introduction
 
