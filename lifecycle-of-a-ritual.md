@@ -1,4 +1,4 @@
-#Lifecycle of a Ritual
+# Lifecycle of a Ritual
 
 ## Sensing
 
