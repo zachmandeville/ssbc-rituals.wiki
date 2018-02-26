@@ -12,7 +12,7 @@ The ritual maintains an intentionally slow pace, and process, so that the commun
 
 ## Intention
 
-Provide a space for SSB Adventurers to step forward and speak aloud their dream for where SSB can go, and the path they'd take to get there.  Then, provide a space for the community to discuss these dreams, to better articulate our values and hopes, and help refine the proposals so they fit our values and need.  Lastly, provide the funding for adventurers to go on their mission, draw out their maps of SSB's expanding world, and come back home to share this adventure with the community.
+Provide a space for SSB Adventurers to speak their dream for where SSB can go and the path they'd take to get there.  Then, provide a space for the community to discuss these dreams, to better articulate our values and hopes, and help refine the proposal for adventure so they fit our values and current need.  Lastly, provide the funding for adventurers to go on their mission, draw out their maps of SSB's expanding world, and come back home to share this adventure with the community.
 
 ## Participants
 

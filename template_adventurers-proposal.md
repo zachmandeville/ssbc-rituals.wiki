@@ -2,7 +2,10 @@
 
 # Adventure Proposal Template
 
-_Fill out each section below using the prompts provided.  Also, it is good to remember the objectives of any grant adventure:_
+> You can copy the raw version of this template to better fill it out.  To do so, click the raw link in the top right and then select all and copy!
+
+_Fill out each section below using the prompts provided._
+_Also, it is good to remember the objectives of any grant adventure, and so here they are!:_
 ```
 Adventure Objectives
 ====================
@@ -21,6 +24,9 @@ What We don't want:
 - too much paperwork
 - 100% perfect completion
 ```
+_and now the prompts!_
+
+----
 
 ## Summary
 _What are you going to do? (does it relate to what we want more of?)_

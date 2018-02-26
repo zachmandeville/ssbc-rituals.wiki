@@ -12,11 +12,11 @@ The proposal seeks to answer these three questions:
 * How are you going to spread your 1 month of work?
 * why are you motivated to do this?
 
-The proposal you write should not be considered a final, unchangeable thing.  We encourage each other to share early, and get feedback to better shape your dream. Think of your initial proposal as like a dream of a land just beyond the borders of what we know.  You share this dream and correlate it with what the community knows, to start to build a sketch of a map of this place.  The final proposal would be a rough map of what we think this place would look like, and how to get there, along with a list of supplies for your adventure.  We do not expect it to be entirely mapped yet (otherwise, the adventure wouldn't be necessary), but the path should feel do-able.
+The proposal you write should not be considered a final, unchangeable thing.  We encourage each other to share early, and get feedback to better shape your dream. Think of your initial proposal as like a dream of a land just beyond the borders of what we know.  You share this dream and correlate it with what the community knows, to start to build a map of this place.  The final proposal,then,  would be a rough map of what we think this place would look like, how you think you could  get there, and a list of supplies for your adventure.  We do not expect it to be entirely mapped yet (otherwise, the adventure wouldn't be necessary), but the path should feel do-able.
 
 ## Where it Lives
+The template for a proposal lives within this wiki, accessible here: [Adventurer's Proposal Template](template_adventurers-proposal)
 
-There is a template to start your proposal that you can find [here](template_adventurers-proposal)
-When your unique proposal feels ready to share, you would want to share it within the current Grant Proposal thread, which arrives once at the start of each month.  
+When your proposal feels ready to share, place it within the current Grant Proposal thread, which arrives once at the start of each month.  
 
-We also need a [note to nathan](note-to-nathan)
+If your proposal is not chosen this month, it does not mean it will never be chosen--only that others seemed to fit the current ability and needs of that month.  And so, you are heartily encouraged to submit it again the following month.
