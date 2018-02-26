@@ -1,3 +1,5 @@
+:meta:
+
 # Lifecycle of a Ritual
 
 ## Sensing
